@@ -199,6 +199,23 @@ const pags = (carpeta, n) => Array.from({ length: n }, (_, i) => `assets/trabajo
 
 const TRABAJOS = [
   {
+    titulo: "Fotografía de producto para Instagram",
+    cliente: "Stradivarius y El Corte Inglés",
+    categoria: "Fotografía y redes sociales",
+    curso: "2º curso",
+    tipoVisor: "diapositivas",
+    paginas: pags("fotografia", 6),
+    descripcion: "Dos retos de fotografía de producto: el perfume Nº 133 Pretty Blossom de Stradivarius y un surtido navideño de Pan de Cádiz de El Corte Inglés. De la foto original a la publicación final: composición con la regla de los tercios, edición en formato 4:5, leyenda y pie de foto, y cómo quedaría en el perfil de Instagram.",
+    estrategia: [
+      ["Composición", "Regla de los tercios: en el perfume, encuadre natural con el frasco en la columna central; en el surtido, una diagonal que guía la mirada hasta el Pan de Cádiz."],
+      ["Edición", "Recorte vertical 4:5, más luz y contraste, viñeta suave y tonos cálidos para que las dos piezas parezcan de la misma campaña."],
+      ["Publicación", "Leyenda corta en el tercio superior sin tapar el producto, pies de foto con hashtags y una pregunta para generar comentarios, y un feed coherente."],
+      ["Aprendizaje", "Decidir dónde quiero que mire el usuario antes de disparar: en Instagram una imagen se mira apenas unos segundos."],
+    ],
+    herramientas: ["Fotografía de producto", "Edición", "Instagram", "Copywriting"],
+    enlace: "",
+  },
+  {
     titulo: "Promoción Plan Dúo",
     cliente: "CineDUO El Portil",
     categoria: "Web · Promoción y reservas",
