@@ -327,7 +327,9 @@ function bindViewer(root) {
   imgs.forEach(im => im.addEventListener("load", update));
   // Email o web en HTML: el marco crece hasta el alto de la página y se recorre con el scroll del recuadro
   const frame = $(".v-frame", v);
+  let cargas = 0;
   if (frame) frame.addEventListener("load", () => {
+    if (cargas++) v.scrollTop = 0; // al cambiar de página dentro de una web, vuelve arriba
     try {
       const doc = frame.contentDocument.documentElement;
       doc.style.overflow = "hidden";

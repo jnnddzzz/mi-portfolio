@@ -199,6 +199,23 @@ const pags = (carpeta, n) => Array.from({ length: n }, (_, i) => `assets/trabajo
 
 const TRABAJOS = [
   {
+    titulo: "Web en WordPress",
+    cliente: "Sal de la Isla",
+    categoria: "Web · WordPress y contenidos",
+    curso: "2º curso",
+    tipoVisor: "web",
+    web: "assets/trabajos/saldelaisla/index.html",
+    descripcion: "Web en WordPress para Sal de la Isla, una tienda ficticia de conservas y salazones de San Fernando. Personalicé el tema, la portada, el menú y el pie, y escribí y maqueté tres artículos sobre la mojama de Cádiz: cómo se elabora, la almadraba y su historia desde los fenicios. Navega por ella: el menú funciona aquí mismo.",
+    estrategia: [
+      ["Marca", "Identidad marinera con los colores de la bahía (azul mar, arena y ocre), titulares con serifa y una portada con ola que presenta la tienda en un vistazo."],
+      ["Contenido", "Blog de producto con tres artículos que cuentan el origen de la mojama: elaboración con sal de las salinas y viento de Levante, la almadraba y tres mil años de salazón en Cádiz."],
+      ["Edición", "Editor de bloques de WordPress: estilos globales con CSS propio, columnas, botones, imágenes destacadas y menú de navegación."],
+      ["Objetivo", "Acercar el producto local y dar confianza: explicar de dónde viene lo que se vende y por qué es especial antes de pedir la compra."],
+    ],
+    herramientas: ["WordPress", "Editor de bloques", "CSS", "Copywriting", "Marketing de contenidos"],
+    enlace: "assets/trabajos/saldelaisla/index.html",
+  },
+  {
     titulo: "Fotografía de producto para Instagram",
     cliente: "Stradivarius y El Corte Inglés",
     categoria: "Fotografía y redes sociales",
