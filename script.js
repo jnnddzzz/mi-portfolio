@@ -812,17 +812,8 @@ addEventListener("scroll", onScroll, { passive: true });
 onScroll();
 
 /* =========================================================
-   Efectos globales: cintas de texto, enlaces y botones magnéticos
+   Efectos globales: enlaces y botones magnéticos
    ========================================================= */
-// Cintas de texto infinitas que aceleran y se inclinan con la velocidad del scroll
-const marquees = $$(".marquee").map((m, i) => {
-  const t = m.dataset.text;
-  m.innerHTML = `<div class="mq-track">${Array.from({ length: 6 }, () => `<span>${t.split("·").filter(x => x.trim()).map(w => `${esc(w.trim())}<i>✦</i>`).join("")}</span>`).join("")}</div>`;
-  return { track: $(".mq-track", m), x: 0, dir: i % 2 ? 1 : -1, w: 0 };
-});
-const medirMarquees = () => marquees.forEach(m => { m.w = m.track.firstElementChild.offsetWidth; });
-medirMarquees(); addEventListener("load", medirMarquees); addEventListener("resize", medirMarquees);
-
 // Enlaces con texto que "rueda" al pasar el ratón
 $$(".nav-links a, .nav-cta, .footer a, .sub-nav a").forEach(a => {
   const nodo = [...a.childNodes].find(n => n.nodeType === 3 && n.textContent.trim());
@@ -844,21 +835,12 @@ if (finePointer && !reduced) $$(".pill, .nav-cta, .gal-arrow, .lb-arrow, .ch-tog
   b.addEventListener("mouseleave", () => { b.style.transform = ""; });
 });
 
-let velY = 0, prevY = scrollY;
 const caseMedia = $$(".case-media");
 (function loop() {
-  // velocidad del scroll suavizada, para acelerar e inclinar las cintas de texto
-  velY += ((scrollY - prevY) - velY) * 0.12; prevY = scrollY;
   if (scrollY !== ultimaY) { ultimaY = scrollY; pintarColecciones(); }
   if (!reduced) {
     const vh = innerHeight;
     if (hero.getBoundingClientRect().bottom > 0) stepBubbles();
-    marquees.forEach(m => {
-      if (!m.w) return;
-      m.x += m.dir * (0.6 + Math.min(Math.abs(velY), 60) * 0.35);
-      if (m.x <= -m.w) m.x += m.w; if (m.x > 0) m.x -= m.w;
-      m.track.style.transform = `translate3d(${m.x}px,0,0) skewX(${Math.max(-12, Math.min(12, -velY * 0.4))}deg)`;
-    });
     caseMedia.forEach(m => {
       const r = m.getBoundingClientRect();
       if (r.top > vh || r.bottom < 0) return;
