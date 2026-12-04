@@ -2,7 +2,7 @@
 
 Portfolio personal de Marketing y Publicidad (2º Técnico Superior). Web estática oscura con concepto de presentación de producto (estilo Apple), interactiva y sin dependencias: HTML + CSS + JavaScript.
 
-**Interacciones:** burbujas con el logo de cada red en la portada (flotan, se arrastran y abren tus redes), intro con contador, foto de portada que se encoge, cintas de texto que aceleran con el scroll, apartados desplegables, enlaces con texto que rueda y botones magnéticos.
+**Interacciones:** burbujas con el logo de cada red en la portada (flotan, se arrastran y abren tus redes), intro con contador, foto de portada que se encoge, apartados desplegables, enlaces con texto que rueda y botones magnéticos.
 
 ## Secciones
 1. **Inicio**: insignia de estudios, foto, nombre gigante y burbujas con enlaces (`BURBUJAS`)
